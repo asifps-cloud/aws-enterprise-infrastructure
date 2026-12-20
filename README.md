@@ -12,7 +12,9 @@ The networking infrastructure is provisioned and managed using Terraform.
 
 **Current implementation status:** Networking infrastructure deployed and independently verified in AWS.
 
-## Architecture
+## Architecture Diagram
+
+![AWS Networking Architecture](docs/architecture/networking-architecture.png)
 
 ### AWS Infrastructure
 
